@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 11 — Mini SPA (Vanilla JS)</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #fafafa;
+        color: #111;
+      }
+
+      header {
+        padding: 14px 16px;
+        border-bottom: 1px solid #e5e5e5;
+        background: white;
+        position: sticky;
+        top: 0;
+      }
+
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+
+      .nav {
+        display: flex;
+        gap: 8px;
+        margin-top: 10px;
+      }
+
+      button {
+        padding: 10px 12px;
+        border: 1px solid #ddd;
+        background: white;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      button.primary {
+        background: #111;
+        color: white;
+        border-color: #111;
+      }
+
+      .card {
+        background: white;
+        border: 1px solid #eee;
+        border-radius: 10px;
+        padding: 14px;
+      }
+
+      .muted {
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>Mini SPA (Vanilla JS)</strong>
+      <div class="muted">UI = render(state). One HTML file. No full page reload.</div>
+      <div class="nav">
+        <button id="homeBtn" class="primary">Home</button>
+        <button id="profileBtn">Profile</button>
+        <button id="toggleThemeBtn">Toggle theme</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="app"></div>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Single Page Application Demo</title>
+    <style>
+        header {
+            padding: 14px 16px;
+            border-bottom: 1px solid #e5e5e5;
+            background: white;
+            position: sticky;
+            top: 0;
+        }
+
+        main {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        .nav {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h2>Mini SPA</h2>
+        <div class="nav">
+            <button id="homeBtn">Home</button>
+            <button id="profileBtn">Profile</button>
+        </div>
+    </header>
+
+    <main>
+        <div id="container"></div>
+    </main>
+
+    <script type="module" src="./app.js">
+
+    </script>
+</body>
+
+</html>
